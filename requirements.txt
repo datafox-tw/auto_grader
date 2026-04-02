@@ -1,0 +1,9 @@
+fitz==0.0.1.dev2
+matplotlib==3.10.8
+numpy==2.4.4
+protobuf==7.34.1
+python-dotenv==1.2.2
+google
+google-genai
+openai
+pandas
